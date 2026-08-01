@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="el">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ζητήστε αξιολόγηση | APL GROUP</title>
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="assets/logo.png">
+<meta name="theme-color" content="#062f55"><link rel="manifest" href="manifest.webmanifest"></head>
+<body>
+
+<header>
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <div>09:00–19:00 · Εξυπηρέτηση σε όλη την Ελλάδα</div>
+      <div class="topbar-links">
+        <a href="tel:+302441041441">☎ 24410 41441</a>
+        <a href="mailto:apl@apl.gr">✉ apl@apl.gr</a>
+      </div>
+    </div>
+  </div>
+  <div class="container nav">
+    <a class="brand" href="index.html">
+      <img src="assets/logo.png" alt="APL GROUP">
+      <span class="brand-text"><strong>APL GROUP</strong><small>Complete Building Solutions</small></span>
+    </a>
+    <nav id="mainNav"><a class="" href="index.html">Αρχική</a><a class="" href="services.html">Υπηρεσίες</a><a class="" href="programs.html">Προγράμματα</a><a class="" href="company.html">Η εταιρεία</a><a class="" href="faq.html">Συχνές Ερωτήσεις</a><a href="contact.html">Επικοινωνία</a><a class="nav-cta" href="assessment.html">Ζητήστε αξιολόγηση</a><a class="lang" href="en/index.html">EN</a></nav>
+    <button class="menu-btn" id="menuBtn" aria-label="Menu">☰</button>
+  </div>
+</header>
+
+
+
+<main>
+<section class="page-hero">
+  <div class="container">
+    <h1>Ζητήστε αξιολόγηση</h1>
+    <p>Περιγράψτε μας το έργο ή την ανάγκη σας και η ομάδα της APL GROUP θα επικοινωνήσει μαζί σας.</p>
+  </div>
+</section>
+<section>
+  <div class="container">
+    <div class="assessment-intro">
+      <div class="kicker">Αρχική τεχνική επικοινωνία</div>
+      <h2>Πείτε μας τι χρειάζεστε.</h2>
+      <p class="lead">Η υποβολή της φόρμας δεν αποτελεί δεσμευτική προσφορά. Θα ακολουθήσει επικοινωνία για διευκρινίσεις και αξιολόγηση.</p>
+    </div>
+    <form action="send.php" method="post" accept-charset="UTF-8" style="max-width:860px;margin:auto">
+      <div class="form-row">
+        <div class="field"><label>Ονοματεπώνυμο</label><input name="name" required autocomplete="name"></div>
+        <div class="field"><label>Τηλέφωνο</label><input type="tel" name="phone" required autocomplete="tel" inputmode="tel"></div>
+      </div>
+      <div class="field"><label>Email</label><input type="email" name="email" autocomplete="email" inputmode="email"></div>
+      <div class="field"><label>Υπηρεσία</label>
+        <select name="service">
+          <option>Ενεργειακή αναβάθμιση</option>
+          <option>Ανακαίνιση</option>
+          <option>Ανελκυστήρας</option>
+          <option>Κατασκευή</option>
+          <option>Πρόγραμμα επιδότησης</option>
+          <option>Άλλο</option>
+        </select>
+      </div>
+      <div class="field"><label>Περιγραφή έργου ή αιτήματος</label><textarea name="message" required></textarea></div>
+      <input type="hidden" name="lang" value="el">
+      <input type="hidden" name="subject" value="Αίτημα αξιολόγησης έργου">
+      <div class="hp-field" aria-hidden="true"><label>Website</label><input name="website" tabindex="-1" autocomplete="off"></div>
+      <div class="consent"><label><input type="checkbox" name="privacy" value="1" required> Έχω διαβάσει και αποδέχομαι την <a href="privacy.html" target="_blank">Πολιτική Απορρήτου</a>.</label></div>
+      <button class="submit" type="submit">Αποστολή αιτήματος</button>
+    </form>
+  </div>
+</section>
+</main>
+
+
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div><div class="footer-logo"><img src="assets/logo.png" alt="APL GROUP"><strong>APL GROUP</strong></div><p>Ολοκληρωμένες τεχνικές και κατασκευαστικές λύσεις σε όλη την Ελλάδα.</p></div>
+      <div><strong>Επικοινωνία</strong><p>4ο χλμ Π.Ο. Καρδίτσας–Τρικάλων<br>24410 41441<br>Fax 24410 42242<br>apl@apl.gr</p></div>
+      <div><strong>Νομικά</strong><p><a href="privacy.html">Πολιτική Απορρήτου</a><br><a href="cookies.html">Πολιτική Cookies</a><br><a href="terms.html">Όροι Χρήσης</a></p></div>
+    </div>
+    <div class="footer-bottom">© 2026 APL GROUP. Με την επιφύλαξη παντός δικαιώματος.</div>
+  </div>
+</footer>
+<div class="mobile-bar">
+  <a href="tel:+302441041441">☎<br>Κλήση</a>
+  <a href="assessment.html">✎<br>Αξιολόγηση</a>
+  <a href="mailto:apl@apl.gr">✉<br>Email</a>
+</div>
+<script src="assets/site.js"></script>
+</body></html>
